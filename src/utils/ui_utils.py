@@ -9,10 +9,10 @@ BUTTON_STYLE = """
         background-color: #3498db;
         color: white;
         border: none;
-        padding: 10px 20px;
-        font-size: 14px;
+        padding: 8px 16px;
+        font-size: 13px;
         border-radius: 5px;
-        min-height: 40px;
+        min-height: 36px;
     }
     QPushButton:hover {
         background-color: #2980b9;
